@@ -7,4 +7,5 @@ Group Meeting
 * Worked on Project part 1
 * Worked on Lab 4
 * Made the planning board
+* Added the user stories to the project board
 
