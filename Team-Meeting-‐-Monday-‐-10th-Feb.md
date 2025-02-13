@@ -1,0 +1,6 @@
+-Discussed the expectations and deliverables needed in project part 2
+-Divided work equally amongst all the team members
+-Simba, Tinashe and Garrick work on User Stories (Product Backlog)
+-Iqra and Heena work on User Interface Mock-ups and Storyboard 
+-Matthew work on CRC cards
+-Discussed the design and functionality of the App
