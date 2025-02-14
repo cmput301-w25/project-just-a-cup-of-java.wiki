@@ -1,4 +1,4 @@
-## Online Meeting
+## Online Meeting Feb 10 2025
 * Updates: Garrick Started with User Stories
 * Distributed Tasks to Everyone
 * Discussed the design and functionality of the App
