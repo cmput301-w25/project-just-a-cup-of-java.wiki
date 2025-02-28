@@ -30,3 +30,15 @@ Distribution of Tasks:
 TOOD:
 * Start working on Project part 3
 * Finish up last parts of Project part 2
+
+## Group Meeting Feb 27 2025
+* TA Updates:
+> * UI Mockup is blurry, and TA can't see what the pages are saying
+> * UI Mockup has a few selected items 
+> * CRC Card: All holders can be a class, use Java naming conventions, and remove homepage class
+TODO:
+* Update CRC cards and UI Mockup according to TA feedback
+* Create test data for project part 3
+* `IMPORTANT:` Set internal deadline for project part 3 to account for any merge conflicts, etc.
+
+
