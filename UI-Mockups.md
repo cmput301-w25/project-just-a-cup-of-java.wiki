@@ -1,9 +1,7 @@
 
-![StoryBoard](https://github.com/user-attachments/assets/bfab2f7d-6866-4448-9c83-7884f9b88ea3)
-
 # Project Design Documentation
 Welcome to our project design documentation. Here you can see our user interface storyboard.
-<img width="1088" alt="Screenshot 2025-02-14 at 16 58 47" src="https://github.com/user-attachments/assets/e0e02224-6807-4744-816b-8957d9c3958c" />
+![StoryBoard](https://github.com/user-attachments/assets/bfab2f7d-6866-4448-9c83-7884f9b88ea3)
 
 
 Please visit link for better view:
