@@ -12,3 +12,6 @@ UI/UX
 * Follower Requests: Heena
 * Add Mood Event:
 * Mood Info Page:
+<br/>
+Database:
+Garrick, Tinashe
