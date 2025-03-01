@@ -41,4 +41,9 @@ TODO:
 * Create test data for project part 3
 * `IMPORTANT:` Set internal deadline for project part 3 to account for any merge conflicts, etc.
 
+## Work Session March 1 2025
+* Work done:
 
+TODO:
+* Create UI tests
+* 
