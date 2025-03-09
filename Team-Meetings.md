@@ -47,3 +47,9 @@ TODO:
 TODO:
 * Create UI tests
 * 
+
+## Group Meeting March 6 2025
+
+TODO:
+* Finish up tasks for project part 3
+* Create unit tests for project part 3
