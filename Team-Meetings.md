@@ -54,9 +54,6 @@ TODO:
 * Finish up tasks for project part 3
 * Create unit tests for project part 3
 
-##Group Discussion March 10th
-* Finalizing the edit, delete, mood history pages
-* UML diagram 
 
 ## Group Meeting March 11 2025
 Worked on edit/delete mood, javadocs, following, photos, some consistency in photo types, and user casting.
