@@ -31,6 +31,20 @@ TOOD:
 * Start working on Project part 3
 * Finish up last parts of Project part 2
 
+
+## Group Meeting Feb 25 2025
+Division of the final project among the group members:
+
+4 people work on UI/UX 2 people focus on the database/schema
+
+User profile: Simba
+Mood history - Possibly Heena
+Landing Page - Iqra
+Add Mood - Iqra
+Follower requests - Possibly Heena
+Add Mood Event -
+Mood Info page -
+
 ## Group Meeting Feb 27 2025
 * TA Updates:
 > * UI Mockup is blurry, and TA can't see what the pages are saying
