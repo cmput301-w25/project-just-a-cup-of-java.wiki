@@ -76,5 +76,13 @@ TODO:
 ## Group Meeting March 11 2025
 Worked on edit/delete mood, javadocs, following, photos, some consistency in photo types, and user casting.
 
+## Group Meeting march 13 2025
+-generated javadocs
+-got feedback from TA - complete all functionalities then enhance code later
+-Simba: working on adding image functionality
+-Tinashe: working on adding/deleting mood events to Database, fixing small errors
+-Heena: working on edit functionalities
+-Iqra: working on posting private and public mood events
+-Garrick: working on following page  
 
 
