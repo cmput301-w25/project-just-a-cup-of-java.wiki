@@ -86,3 +86,20 @@ Worked on edit/delete mood, javadocs, following, photos, some consistency in pho
 -Garrick: working on following page  
 
 
+
+
+## Group Meeting March 20th 2025
+- Tinashe: 4.1.1, 4.2.1, 4.3.1, 4.4.1
+- Garrick: 5.1.1, 5.2.1, 5.2.2, 3.2.1
+- Iqra & Heena: 3.3.1, 5.3.1, 5.4.1, 5.5.1, 5.6.1 trigger and explanation is the same thing - change the xml for that
+- Simba: 5.7.1, 5.7.2
+- Matthew: Geolocation and Maps
+
+Things that we need to polish: 1.7.1 - as a group and make a working app between two users 
+
+Offline Behaviour - possibly Tinashe
+WOW FACTOR - IF WE HAVE TIME
+
+
+
+
