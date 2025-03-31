@@ -2,4 +2,4 @@
 Welcome to the object oriented analysis documentation for our project. Here are our CRC cards.
 
 ## CRC Cards
-![cmput301 Crc cards (1)](https://github.com/user-attachments/assets/c1de80e0-520c-4e69-b629-6853227f1bb4)
+![image](https://github.com/user-attachments/assets/d5b303c4-07f3-42d1-9e56-65c0ee62809a)
